@@ -1,0 +1,426 @@
+.booking {
+  padding: 40px 0;
+}
+
+.booking h1 {
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.trip-summary {
+  margin-bottom: 30px;
+}
+
+.trip-summary h3 {
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.trip-summary p {
+  margin: 8px 0;
+  color: #666;
+}
+
+.stops-selection {
+  margin-bottom: 30px;
+}
+
+.stops-selection h3 {
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.seat-selection {
+  margin-bottom: 30px;
+}
+
+.seat-selection h3 {
+  margin-bottom: 15px;
+  color: #007bff;
+}
+
+.lock-info {
+  background: #fff3cd;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  border-left: 4px solid #ffc107;
+}
+
+.lock-info p {
+  margin: 0;
+  color: #856404;
+}
+
+.seat-legend {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-item span:first-child {
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.seat-map {
+  margin-bottom: 20px;
+}
+
+.seats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+  gap: 10px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.seat {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seat:hover:not(:disabled) {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.seat:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.seat-available {
+  background: #28a745;
+  color: white;
+  border-color: #28a745;
+}
+
+.seat-available:hover:not(:disabled) {
+  background: #218838;
+}
+
+.seat-locked {
+  background: #ffc107;
+  color: #333;
+  border-color: #ffc107;
+}
+
+.seat-booked {
+  background: #dc3545 !important;
+  color: white !important;
+  border-color: #c82333 !important;
+  opacity: 1 !important;
+  cursor: not-allowed !important;
+}
+
+.seat-booked:hover {
+  background: #c82333 !important;
+  transform: none !important;
+}
+
+.seat-selected {
+  border: 4px solid #007bff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.3);
+}
+
+.fare-info {
+  background: #e7f3ff;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 20px 0;
+  border-left: 4px solid #007bff;
+}
+
+.fare-info h4 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.fare-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.passenger-details {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.passenger-details h3 {
+  margin-bottom: 20px;
+  color: #007bff;
+}
+
+.fare-summary {
+  background: #e7f3ff;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 20px 0;
+  border-left: 4px solid #007bff;
+}
+
+.fare-summary h4 {
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.fare-summary p {
+  font-size: 18px;
+  color: #333;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  flex: 1;
+}
+
+.booking-payment {
+  padding: 40px 0;
+}
+
+.payment-card {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.payment-card h2 {
+  margin-bottom: 30px;
+  color: #007bff;
+  text-align: center;
+}
+
+.payment-summary {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.payment-summary h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-item.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #007bff;
+  margin-top: 10px;
+  padding-top: 15px;
+  border-top: 2px solid #007bff;
+}
+
+.payment-method {
+  margin-bottom: 30px;
+}
+
+.payment-method h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.payment-option:hover {
+  border-color: #007bff;
+  background: #f0f7ff;
+}
+
+.payment-option.active {
+  border-color: #007bff;
+  background: #e7f3ff;
+}
+
+.payment-option input {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.payment-option span {
+  font-size: 16px;
+}
+
+.payment-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.payment-processing {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #007bff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.payment-processing p {
+  font-size: 18px;
+  color: #333;
+  margin: 10px 0;
+}
+
+.payment-processing .note {
+  font-size: 14px;
+  color: #666;
+}
+
+.payment-failed {
+  text-align: center;
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #ffc107;
+}
+
+.payment-failed h3 {
+  color: #856404;
+  margin-bottom: 10px;
+}
+
+.payment-failed p {
+  color: #856404;
+}
+
+.booking-success {
+  padding: 60px 0;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.success-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.success-card h1 {
+  color: #28a745;
+  margin-bottom: 20px;
+}
+
+.success-card p {
+  margin: 10px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.booking-details {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.detail-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.detail-item:last-child {
+  border-bottom: none;
+}
+
+.success-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.success-actions button {
+  min-width: 200px;
+}
+
+@media (max-width: 768px) {
+  .seats-grid {
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    gap: 8px;
+    padding: 15px;
+  }
+  
+  .seat {
+    width: 50px;
+    height: 50px;
+    font-size: 12px;
+  }
+}
+
